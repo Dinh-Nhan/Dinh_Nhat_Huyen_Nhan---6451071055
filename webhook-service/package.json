@@ -1,0 +1,14 @@
+{
+  "name": "webhook-service",
+  "version": "1.0.0",
+  "description": "Receives Facebook webhook events and pushes to Kafka",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "kafkajs": "^2.2.4"
+  }
+}

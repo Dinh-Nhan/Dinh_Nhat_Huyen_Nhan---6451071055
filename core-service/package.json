@@ -1,0 +1,15 @@
+{
+  "name": "core-service",
+  "version": "1.0.0",
+  "description": "Consumes Kafka events, classifies via AI, takes action via Facebook API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "kafkajs": "^2.2.4",
+    "openai": "^4.52.0"
+  }
+}
